@@ -58,7 +58,7 @@
     "webpack-cli": "3.3.12"
   },
   "dependencies": {
-    "@mattermost/compass-icons": "^0.1.10",
+    "@mattermost/compass-icons": "^0.1.67",
     "@types/react-select": "3.0.23",
     "core-js": "3.6.5",
     "mattermost-redux": "5.23.0",
