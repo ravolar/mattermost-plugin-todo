@@ -1,8 +1,6 @@
 module github.com/mattermost/mattermost-plugin-todo
 
-go 1.22
-
-toolchain go1.22.8
+go 1.25.0
 
 require (
 	github.com/gorilla/mux v1.8.1
@@ -57,7 +55,7 @@ require (
 	golang.org/x/crypto v0.25.0 // indirect
 	golang.org/x/net v0.27.0 // indirect
 	golang.org/x/sys v0.22.0 // indirect
-	golang.org/x/text v0.16.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240722135656-d784300faade // indirect
 	google.golang.org/grpc v1.65.0 // indirect
 	google.golang.org/protobuf v1.34.2 // indirect
